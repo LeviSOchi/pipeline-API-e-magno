@@ -29,3 +29,5 @@ Faça uma query para pegar todas as cotações de bitcoin na tabela bitcoin_dado
 agent.print_response("""
 Faça uma análise super complexa sobre o bitcoin usando os dados da tabela bitcoin_dados
 """)
+
+#fim
